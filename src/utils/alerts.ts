@@ -37,10 +37,16 @@ export function createCustomAlert(
     //     metadata: {}
     // })
   }
-
+  
+  let name_ = 'scammer-nft-trader';
+  if(name == 'nft-possible-phishing-transfer'){
+    name_ = `nft-possible-phishing-transfer`
+  } else if(name == `nft-phishing-sale`){
+    name_ = `nft-phishing-sale`
+  }
 
   const findingInput = {
-    name: 'scammer-nft-trader',
+    name: name_,
     description,
     alertId: name,
     severity: severity,

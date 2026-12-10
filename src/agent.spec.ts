@@ -225,6 +225,7 @@ describe("NFT trader test", () => {
 
             expect(findings.length).toBe(1);
             expect(findings[0].severity).toBe(1);
+            expect(findings[0].name).toBe(`scammer-nft-trader`);
             expect(findings[0].metadata.floorPriceDiff).toBe("+20.00%")
             expect(findings[0].labels).toStrictEqual(
 
@@ -264,7 +265,7 @@ describe("NFT trader test", () => {
             )
             const findings = await handleTransaction(demoEvent, mockApi);
             //console.log(JSON.stringify(findings, null, 2))
-
+            expect(findings[0].name).toBe(`scammer-nft-trader`);
             expect(findings[0].labels).toStrictEqual(
                 [
                     {
@@ -333,8 +334,9 @@ describe("NFT trader test", () => {
             )
 
             const findings = await handleTransaction(demoEvent, mockApi);
-            //console.log(JSON.stringify(findings, null, 2))
+            console.log(JSON.stringify(findings, null, 2))
             expect(findings[0].severity).toBe(3);
+            expect(findings[0].name).toBe(`nft-possible-phishing-transfer`);
             expect(findings[0].labels).toStrictEqual(
 
                 [
@@ -387,6 +389,7 @@ describe("NFT trader test", () => {
             console.log("saleFindings", JSON.stringify(saleFindings, null, 2))
 
             expect(saleFindings[0].severity).toBe(4);
+            expect(saleFindings[0].name).toBe(`nft-phishing-sale`);
             expect(saleFindings[0].labels).toStrictEqual(
 
                 [

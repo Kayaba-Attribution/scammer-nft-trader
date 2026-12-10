@@ -73,7 +73,7 @@ Planned:
 > Mutant Hound Collars 9911 sold for less than -99% of the floor price, at 0.0002 ETH with collection floor of 0.58 ETH
 ```
 5 findings for transaction 0x4fff109d9a6c030fce4de9426229a113524903f0babd6de11ee6c046d07226ff {
-  "name": "scammer-nft-trader",
+  "name": "nft-possible-phishing-transfer",
   "description": "Mutant Hound Collars 9911 sold for less than -99% of the floor price, at 0.0002 ETH with collection floor of 0.58 ETH",
   "alertId": "nft-possible-phishing-transfer",
   "protocol": "ethereum",
@@ -133,7 +133,7 @@ Planned:
 
 ```
 1 findings for transaction 0xdc6fd3c2846f330aec65615341789397e1a9bb37a471851fe68b2db20a5a7b9f {
-  "name": "scammer-nft-trader",
+  "name": "nft-phishing-sale",
   "description": "Mutant Hound Collars 6262 sold to 0x679d5162bad71990abca0f18095948c12a2756b0 by 0xbf96d79074b269f75c20bd9fa6daed0773209ee7 possibly stolen from 0x08395c15c21dc3534b1c3b1d4fa5264e5bd7020c in opensea at -0.17% of floor after 423.40 minutes for a profit of 0.579 ETH, for a value of 0.5790 ETH where the price floor is 0.58 ETH",
   "alertId": "nft-phishing-sale",
   "protocol": "ethereum",
